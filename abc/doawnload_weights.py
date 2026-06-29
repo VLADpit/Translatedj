@@ -1,7 +1,7 @@
 import os
 from transformers import AutoModelForSeq2SeqLM, AutoTokenizer
 
-MODEL_NAME = "facebook/nllb-200-distilled-1.3B"
+MODEL_NAME = 'Basilick1/abkhaz_translater'
 SAVE_DIR = "weights"
 
 def main():
